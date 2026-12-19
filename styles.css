@@ -4,10 +4,25 @@
   --muted: #666;
   --rule: #e3e3e3;
   --link: #0b57d0;
-  color-scheme: light dark;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #161616;
+  --fg: #e6e6e6;
+  --muted: #a0a0a0;
+  --rule: #333;
+  --link: #8ab4f8;
+  color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #161616; --fg: #e6e6e6; --muted: #a0a0a0; --rule: #333; --link: #8ab4f8; }
+  :root:not([data-theme="light"]) {
+    --bg: #161616;
+    --fg: #e6e6e6;
+    --muted: #a0a0a0;
+    --rule: #333;
+    --link: #8ab4f8;
+    color-scheme: dark;
+  }
 }
 
 body {
@@ -34,6 +49,23 @@ h1 { font-size: 1.5rem; margin: 16px 0 4px; }
 h1 a { color: inherit; }
 .role { color: var(--muted); margin: 0 0 16px; font-size: 0.95rem; }
 .links { display: flex; flex-direction: column; gap: 4px; }
+
+.theme-toggle {
+  margin-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: none;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.theme-toggle:hover { color: var(--fg); border-color: var(--muted); }
+.theme-toggle svg { display: block; }
 
 h2 { font-size: 1.15rem; margin: 40px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--rule); }
 main > section:first-child h2 { margin-top: 0; }

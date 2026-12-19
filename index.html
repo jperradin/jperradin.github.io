@@ -6,7 +6,14 @@
 <title>Julien Perradin — Computational Physics of Disordered Materials</title>
 <meta name="description" content="Dr. Julien Perradin — computational physicist working on statistical physics, disordered systems, and polyamorphism in glasses such as vitreous silica under pressure." />
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-<link rel="stylesheet" href="styles.css?v=3" />
+<script>
+try {
+  var t = localStorage.getItem('theme');
+  if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+} catch (e) {}
+</script>
+<link rel="stylesheet" href="styles.css?v=4" />
+<script src="theme.js" defer></script>
 </head>
 <body>
 <div class="layout">
@@ -24,6 +31,7 @@
     <a href="https://github.com/jperradin">GitHub</a>
     <a href="https://arxiv.org/search/cond-mat?searchtype=author&amp;query=Perradin,+J">arXiv</a>
   </nav>
+  <button id="theme-toggle" class="theme-toggle" type="button"></button>
 </aside>
 
 <main>
