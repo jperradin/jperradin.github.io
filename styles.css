@@ -70,6 +70,7 @@ h1 a { color: inherit; }
 h2 { font-size: 1.15rem; margin: 40px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--rule); }
 main > section:first-child h2 { margin-top: 0; }
 h3 { font-size: 1rem; margin: 20px 0 8px; }
+h4 { font-size: 0.95rem; margin: 16px 0 6px; color: var(--muted); }
 
 .pubs { padding-left: 1.3em; }
 .pubs li { margin-bottom: 12px; }
